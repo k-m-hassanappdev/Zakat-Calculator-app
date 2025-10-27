@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F2F2F2"
+    tools:context=".MainActivity1"
+    >
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🕌 যাকাত কী?"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:paddingBottom="12dp" />
+
+        <!-- Card: Definition -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:radius="10dp"
+            android:elevation="4dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp"
+                android:text="যাকাত ইসলামের পাঁচটি স্তম্ভের একটি। এটি হলো ফরজ দান, যা ধনী মুসলমানদের জন্য নির্ধারিত এবং দরিদ্রদের সহায়তা করার উদ্দেশ্যে প্রদান করা হয়।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Card: Meaning -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:radius="10dp"
+            android:elevation="4dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp"
+                android:text="যাকাত শব্দের অর্থ: পরিশুদ্ধি, পবিত্রতা ও বৃদ্ধি। এটি আত্মাকে লোভ ও অহংকার থেকে এবং সম্পদকে অন্যের হক থেকে পরিশুদ্ধ করে।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Card: Obligation -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:radius="10dp"
+            android:elevation="4dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp"
+                android:text="যাদের কাছে নিসাব পরিমাণ সম্পদ এক হিজরি বছর ধরে থাকে, তাদের ওপর যাকাত ফরজ। যাকাতের হার সাধারণত ২.৫%।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Card: Purpose -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:radius="10dp"
+            android:elevation="4dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp"
+                android:text="যাকাতের উদ্দেশ্য: গরীবদের সাহায্য করা, সম্পদে বরকত আনা, সমাজে অর্থনৈতিক ভারসাম্য ও ন্যায় প্রতিষ্ঠা করা।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Card: Quran Verse -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:radius="10dp"
+            android:elevation="4dp"
+            android:backgroundTint="#E8F5E9">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp"
+                android:text="📖 'তাদের সম্পদে রয়েছে গরীব ও বঞ্চিতের হক।' – সূরা যারিয়াত, আয়াত ১৯"
+                android:textSize="16sp"
+                android:textColor="#2E7D32"
+                android:textStyle="italic" />
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>

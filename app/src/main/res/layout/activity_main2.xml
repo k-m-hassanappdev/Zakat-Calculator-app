@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2"
+    android:padding="16dp"
+    android:background="#F9F9F9"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✅ যাকাত ফরজ হওয়ার শর্তসমূহ"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:paddingBottom="12dp" />
+
+        <!-- Condition 1 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:elevation="4dp"
+            android:radius="10dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="1. ইসলাম ধর্মাবলম্বী হওয়া – যাকাত শুধুমাত্র মুসলমানদের জন্য ফরজ।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Condition 2 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:elevation="4dp"
+            android:radius="10dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="2. বালেগ (প্রাপ্তবয়স্ক) হওয়া – প্রাপ্তবয়স্ক মুসলমানদের ওপর যাকাত ফরজ।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Condition 3 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:elevation="4dp"
+            android:radius="10dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="3. আকıl (বুদ্ধিমান) হওয়া – মানসিক ভারসাম্যহীন ব্যক্তির ওপর যাকাত ফরজ নয়।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Condition 4 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:elevation="4dp"
+            android:radius="10dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="4. সম্পদের মালিক হওয়া – সম্পদ তার নিজের মালিকানায় থাকতে হবে।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Condition 5 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:elevation="4dp"
+            android:radius="10dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="5. নিসাব পরিমাণ সম্পদ থাকা – প্রায় ৭.৫ তোলা সোনা বা ৫২.৫ তোলা রূপার সমমূল্য।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Condition 6 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:elevation="4dp"
+            android:radius="10dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="6. এক হিজরি বছর ধরে সম্পদ থাকা – যাকাতযোগ্য সম্পদ একটানা এক বছর থাকলে ফরজ হয়।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Condition 7 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp"
+            android:radius="10dp"
+            android:backgroundTint="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="7. মূল চাহিদার অতিরিক্ত সম্পদ হওয়া – বসতবাড়ি, খাদ্য, যানবাহন বাদ দিয়ে বাকি সম্পদের হিসাব।"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

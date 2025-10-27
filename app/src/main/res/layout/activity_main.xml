@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="@color/green_700"
+    tools:context=".MainActivity">
+
+    <!-- Background Image with Overlay -->
+    <!-- আপনার কাস্টম ইমেজ যোগ করুন -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/baground"
+        android:scaleType="matrix"
+        android:alpha="0.7"
+    />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center">
+
+        <!-- Header Section -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginBottom="40dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome to Zakat App"
+                android:textColor="@color/green_700"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:shadowColor="#80000000"
+                android:shadowRadius="4"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Purify Your Wealth With Zakat"
+                android:textColor="@color/green_700"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"
+                android:shadowColor="#80000000"
+                android:shadowRadius="2"/>
+        </LinearLayout>
+
+        <!-- Main Buttons -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- What is Zakat Button -->
+                <!-- Info icon যোগ করুন -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/zaket"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="যাকাত কি?"
+                    android:textSize="18sp"
+                app:iconTint="@color/white"
+                app:cornerRadius="12dp"
+                android:layout_marginBottom="8dp"
+                app:backgroundTint="@color/green_700"/>
+
+                <!-- Conditions Button -->
+                <!-- Checklist icon যোগ করুন -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/zakatobligatory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="যাকাত ফরজ হওয়ার শর্ত"
+                    android:textSize="18sp"
+                app:iconTint="@color/white"
+                app:cornerRadius="12dp"
+                android:layout_marginBottom="8dp"
+                app:backgroundTint="@color/green_800"/>
+
+                <!-- Calculator Button (Highlighted) -->
+                <!-- Calculator icon যোগ করুন -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/zakatCalculator"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="যাকাত ক্যালকুলেটর"
+                    android:textSize="20sp"
+                app:iconTint="@color/white"
+                app:cornerRadius="12dp"
+                app:backgroundTint="@color/green_900"
+                android:textStyle="bold"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</RelativeLayout>
